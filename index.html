@@ -73,6 +73,28 @@
     .course-tag { display:inline-block; background:#e6f4fb; color:#056b9b; font-weight:800; font-size:.78rem; padding:6px 10px; border-radius:30px; text-transform:uppercase; letter-spacing:.04em; }
     .course-button { background:var(--azul); color:white; margin-top:6px; }
     .course-note { color:#718096; font-size:.84rem; margin-bottom:0; }
+    .news-section-intro { max-width:780px; color:#526276; }
+    .news-card { margin-top:28px; border:1px solid #dfe8f1; border-radius:16px; overflow:hidden; box-shadow:0 10px 28px #0b376010; background:#fff; }
+    .news-card-header { padding:26px 28px 10px; }
+    .news-meta { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; color:#64748b; font-size:.88rem; }
+    .news-category { display:inline-block; background:#e6f4fb; color:#056b9b; font-weight:800; font-size:.76rem; padding:5px 10px; border-radius:30px; text-transform:uppercase; letter-spacing:.04em; }
+    .news-card h3 { color:var(--azul-escuro); font-size:clamp(1.35rem, 2.5vw, 1.8rem); line-height:1.25; margin:14px 0 8px; }
+    .news-body { padding:0 28px 28px; }
+    .news-body p { color:#42546a; margin:12px 0; }
+    .news-gallery { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:22px 0; }
+    .news-gallery figure { margin:0; background:#f3f6fa; border-radius:12px; overflow:hidden; }
+    .news-gallery a { display:block; }
+    .news-gallery img { display:block; width:100%; height:100%; min-height:230px; max-height:430px; object-fit:cover; transition:transform .25s; }
+    .news-gallery a:hover img { transform:scale(1.025); }
+    .news-gallery figcaption { padding:9px 12px; color:#64748b; font-size:.82rem; }
+    .news-source-link { display:inline-block; margin-top:8px; color:var(--azul); font-weight:800; text-decoration:none; }
+    .news-source-link:hover { text-decoration:underline; }
+    @media (max-width:760px) {
+      .news-card-header { padding:21px 18px 8px; }
+      .news-body { padding:0 18px 22px; }
+      .news-gallery { grid-template-columns:1fr; }
+      .news-gallery img { min-height:180px; max-height:420px; }
+    }
     .publication { background:linear-gradient(120deg, var(--azul-escuro), var(--azul)); color:white; border-radius:18px; padding:34px; }
     .publication h2 { color:white; }
     .publication p { color:#e4f3ff; max-width:720px; }
@@ -122,6 +144,7 @@
         <a href="#institucional">Institucional</a>
         <a href="#diretoria">Diretoria</a>
         <a href="#cursos">Cursos</a>
+        <a href="#noticias">Notícias e Atividades</a>
         <a href="#revista">Revista</a>
         <a href="#contato">Contato</a>
       </div>
@@ -215,7 +238,7 @@
           <img src="assets/curso-loteamentos.jpg" alt="Divulgação do curso Princípios Básicos para Aprovação e Implantação de Loteamentos e Condomínios">
         </div>
         <div class="course-info">
-          <span class="course-tag">Inscrições abertas</span>
+          <span class="course-tag">Curso realizado com sucesso</span>
           <h3>Princípios Básicos para Aprovação e Implantação de Loteamentos e Condomínios</h3>
           <ul>
             <li><strong>Datas:</strong> 26, 27 e 28 de novembro</li>
@@ -224,8 +247,59 @@
             <li><strong>Formato:</strong> curso gratuito</li>
             <li><strong>Local:</strong> R. Dr. Heráclio Gomes, 732 — Jacarezinho/PR</li>
           </ul>
-          <a class="button course-button" href="https://docs.google.com/forms/d/e/1FAIpQLSeNYHSeREB5hIkaCA-T5nXd0vi61mwuv74g2PkrTIW9sAdJ5g/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Inscreva-se no curso ↗</a>
-          <p class="course-note">A inscrição será realizada pelo formulário externo do Google.</p>
+        </div>
+      </article>
+    </section>
+
+
+    <section id="noticias">
+      <div class="section-label">Acompanhe a AEANP</div>
+      <h2>Notícias e atividades</h2>
+      <p class="intro news-section-intro">Confira a participação da Associação em eventos, iniciativas, projetos e ações que fortalecem a Engenharia e a Agronomia no Norte Pioneiro.</p>
+
+      <article class="news-card">
+        <div class="news-card-header">
+          <div class="news-meta">
+            <span class="news-category">Representatividade institucional</span>
+            <span>Publicado em 7 de dezembro de 2026</span>
+          </div>
+          <h3>AEANP presente no 52º EPEC em Foz do Iguaçu</h3>
+          <div class="news-meta">
+            <span>2 a 4 de dezembro de 2026</span>
+            <span>Foz do Iguaçu – Paraná</span>
+          </div>
+        </div>
+        <div class="news-body">
+          <div class="news-gallery">
+            <figure>
+              <a href="assets/noticias/epec-52-aeanp-01.webp" target="_blank" rel="noopener noreferrer" aria-label="Abrir primeira foto da participação da AEANP no 52º EPEC">
+                <img src="assets/noticias/epec-52-aeanp-01.webp" alt="Representantes da AEANP reunidos no painel do 52º EPEC, em Foz do Iguaçu">
+              </a>
+              <figcaption>Representatividade e integração no 52º EPEC.</figcaption>
+            </figure>
+            <figure>
+              <a href="assets/noticias/epec-52-aeanp-02.webp" target="_blank" rel="noopener noreferrer" aria-label="Abrir segunda foto da participação da AEANP no 52º EPEC">
+                <img src="assets/noticias/epec-52-aeanp-02.webp" alt="Participantes reunidos durante atividade e premiação no 19º Prêmio CREA-PR da Qualidade">
+              </a>
+              <figcaption>Encontro de entidades e profissionais do Sistema Confea/Crea.</figcaption>
+            </figure>
+          </div>
+
+          <p>Entre os dias 2 e 4 de dezembro, a Associação dos Engenheiros e Agrônomos do Norte Pioneiro (AEANP) esteve representada no 52º Encontro Paranaense de Entidades de Classe (EPEC), realizado em Foz do Iguaçu – PR, no Rafain Palace Hotel &amp; Convention.</p>
+
+          <p>Com o tema <strong>“Conexões que Transformam”</strong>, o encontro reuniu representantes de entidades de classe, lideranças e profissionais das áreas da Engenharia, Agronomia e Geociências para momentos de integração, troca de experiências e aprendizado, além de debates sobre os rumos das profissões e o desenvolvimento do Paraná.</p>
+
+          <p>Um momento especial para nossa Associação foi o lançamento da <strong>1ª edição da Revista Técnica de Jacarezinho</strong>, publicação desenvolvida a partir da parceria entre a AEANP e o CREA-PR. A iniciativa tem o propósito de valorizar a produção técnica, compartilhar conhecimento e dar visibilidade ao trabalho dos profissionais da nossa região. Agradecemos especialmente aos autores presentes, que contribuíram para tornar esse projeto realidade!</p>
+
+          <p>A programação do encontro também integrou o <strong>35º Fórum de Inspetores</strong> e o <strong>19º Prêmio CREA-PR da Qualidade (PCQ)</strong>, além de atividades e debates sobre cidades preparadas para o futuro, inovação, inteligência artificial e os desafios da atuação profissional.</p>
+
+          <p>A participação em eventos como este fortalece a representatividade da nossa entidade, amplia conexões institucionais e contribui para o desenvolvimento e a valorização das profissões.</p>
+
+          <p><strong>Seguimos trabalhando pelo fortalecimento da Engenharia e pela valorização dos profissionais do Norte Pioneiro!</strong></p>
+
+          <p><strong>AEANP – representatividade, integração e fortalecimento profissional.</strong></p>
+
+          <a class="news-source-link" href="https://entidadesdeclasse.crea-pr.org.br/entidades-de-classe/52o-epec/" target="_blank" rel="noopener noreferrer">Consulte as informações oficiais do 52º EPEC no CREA-PR ↗</a>
         </div>
       </article>
     </section>
